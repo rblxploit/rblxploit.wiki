@@ -1,0 +1,1 @@
+If you encounter any bugs within any of these scripts, please fix them. I am still learning to code (very slowly as I procrastinate a lot and also very busy with school and stuff). You can also contact the original script owner and make an issue with the new script version. If this repository is useful, please do contribute.
