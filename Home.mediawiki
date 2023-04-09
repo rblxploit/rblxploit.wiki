@@ -5,4 +5,6 @@ Welcome to the rblxploit wiki!
 * [[A new version of the script has come out]]
 * [[I would like to fix a script]]
 * [[This script only works on certain executors]]
+* [[A malicious script or virus is in this repo]]
+* [[I want my scripts removed from this repo]]
 * [[Contact me]]
